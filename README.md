@@ -15,6 +15,7 @@
 <img width="987" height="456" alt="image" src="https://github.com/user-attachments/assets/a3610bc3-6e72-4afe-9808-3c1ee5d7d776" />
 <img width="995" height="451" alt="image" src="https://github.com/user-attachments/assets/ddb57b6c-c1e4-4283-a437-8e18862b60e3" />
 ##  Diferència entre IMAP i POP3
+
 IMAP: Els correus es guarden a Internet  i pots veure'ls des de diferents dispositius, com el mòbil o l'ordinador. Si fas un canvi en un, s'actualitza als altres.
 
 POP3: Els correus es descarreguen en un sol dispositiu. Per això, els canvis que fas no s'actualitzen als altres dispositius.
