@@ -18,5 +18,9 @@
 IMAP: Els correus es guarden a Internet  i pots veure'ls des de diferents dispositius, com el mòbil o l'ordinador. Si fas un canvi en un, s'actualitza als altres.
 
 POP3: Els correus es descarreguen en un sol dispositiu. Per això, els canvis que fas no s'actualitzen als altres dispositius.
+## Missatge del teu amic
+<img width="465" height="281" alt="image" src="https://github.com/user-attachments/assets/5bc9bf02-f727-4757-96ef-a9df36aa9c79" />
+<img width="921" height="2048" alt="image" src="https://github.com/user-attachments/assets/afc5546d-0ba8-413d-9f40-e9bb216eb708" />
+
 
 
