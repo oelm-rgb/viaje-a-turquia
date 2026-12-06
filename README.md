@@ -21,6 +21,21 @@ POP3: Els correus es descarreguen en un sol dispositiu. Per això, els canvis qu
 ## Missatge que tens que rebre i enviar
 <img width="465" height="281" alt="image" src="https://github.com/user-attachments/assets/5bc9bf02-f727-4757-96ef-a9df36aa9c79" />
 <img width="921" height="2048" alt="image" src="https://github.com/user-attachments/assets/afc5546d-0ba8-413d-9f40-e9bb216eb708" />
+<img width="1159" height="397" alt="image" src="https://github.com/user-attachments/assets/3f549a82-0370-4b60-95e6-98edd749aafc" />
+<img width="1096" height="619" alt="image" src="https://github.com/user-attachments/assets/99c44bc1-8226-4ba3-9a41-9b3f1c8d9cc8" />
+# RUTA TURQUIA ESTAMBUL-ANKARA-BURSA
+https://maps.app.goo.gl/TaRBgiVzhcgLD1md8
+# CALENDARI 
+<img width="988" height="567" alt="image" src="https://github.com/user-attachments/assets/317d8b1c-163f-4c51-ae5b-f6410757d67a" />
+<img width="1033" height="568" alt="image" src="https://github.com/user-attachments/assets/c2644694-b142-4ab5-b8fb-9ef0e87e7928" />
+<img width="640" height="468" alt="image" src="https://github.com/user-attachments/assets/15212e6a-edef-4d14-ac72-6a28a9283b2a" />
+<img width="664" height="365" alt="image" src="https://github.com/user-attachments/assets/0940c47d-0496-4824-9d40-024f0b47b51f" />
+<img width="672" height="337" alt="image" src="https://github.com/user-attachments/assets/5b17b5ea-e1eb-4ba2-8754-b46901f0bce3" />
+
+
+
+
+
 
 
 
